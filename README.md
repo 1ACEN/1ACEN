@@ -17,6 +17,8 @@ Searches over 10,000 documentation entries and uses a SIEVE cache for repeat que
 
 ### GitHub activity
 
+<img width="100%" src="./assets/activity.svg" alt="Snake tracing my GitHub contributions, refreshed daily">
+
 <img width="100%" src="https://www.gitskins.com/api/section/stats?username=1ACEN&amp;theme=satan" alt="GitHub statistics for 1ACEN">
 
 <details>
