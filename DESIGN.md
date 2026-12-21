@@ -1,6 +1,6 @@
 # Profile design
 
-[GitSkins](https://www.gitskins.com/docs/themes) supplies the activity widgets. To change palettes, replace the theme in README.md and the accent and background in both SVGs together.
+[GitSkins](https://www.gitskins.com/docs/themes) supplies the activity widgets. V2 uses profile.md as the template. Edit design.py for visuals, activity.py for public statistics and game.py for chess rules. The scheduled workflow renders README.md. The board accepts legal UCI moves from position-specific issues. Stale or invalid moves leave it unchanged. Icons from [Simple Icons](https://github.com/simple-icons/simple-icons), with an original SQL glyph. Chess powered by [python-chess](https://github.com/niklasf/python-chess).
 
 |Palette|Theme|Accent|Background|
 |---|---|---|---|
@@ -8,7 +8,7 @@
 |Neon|neon|#38bdf8|#07121b|
 |Zen|zen|#66bb6a|#09130e|
 
-## Theme previews
+## V1 theme previews
 
 ![neon](previews/neon.svg)
 

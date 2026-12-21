@@ -1,0 +1,62 @@
+name: Profile and community chess
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 3 * * *'
+  issues:
+    types: [opened]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml', 'profile.md', '*.py', 'icons.json']
+concurrency:
+  group: profile-render
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+jobs:
+  render:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'Chess ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - run: |
+          python -m pip install --disable-pip-version-check chess==1.11.2
+          python test_game.py
+          python game.py
+      - if: github.event_name != 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python design.py
+          python activity.py
+      - name: Assemble and validate
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re,xml.etree.ElementTree as ET
+          doc=Path('profile.md').read_text()
+          for key in ['recent','moves']:
+              doc=doc.replace('{{'+key+'}}',Path(key+'.md').read_text())
+          for path in re.findall(r'src="(./assets/[^"]+)"',doc): ET.parse(path)
+          assert '{{' not in doc and 'issues/new' in doc
+          Path('README.md').write_text(doc)
+          PY
+          git add README.md assets game.json recent.md moves.md
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Render 1ACEN profile and community board"
+          git pull --rebase origin main
+          git push
+      - name: Close processed chess requests
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if jq -e '.issue.title | test("^Chess [0-9a-f]{12} ([a-h][1-8][a-h][1-8][qrbn]?|restart)$")' "$GITHUB_EVENT_PATH" >/dev/null; then
+            gh issue close "$(jq -r '.issue.number' "$GITHUB_EVENT_PATH")"
+          fi
