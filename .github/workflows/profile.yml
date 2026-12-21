@@ -45,6 +45,10 @@ jobs:
           assert '{{' not in doc and 'issues/new' in doc
           Path('README.md').write_text(doc)
           PY
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            python themes/build.py
+            git add themes
+          fi
           git add README.md assets game.json recent.md moves.md
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'

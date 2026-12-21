@@ -46,17 +46,55 @@ def header():
     save('identity',246,s)
 
 def projects():
-    for i,(name,steps) in enumerate([('LineGuard',['Sensors','Forecast','Alert']),('Strata',['Ingest','Validate','Report']),('Sift',['Query','Index','Rank'])]):
-        s=label(34,48,'0'+str(i+1),18,'m')+label(34,96,name,36,'','font-weight="bold"')
+    icons = {
+            "payment": "M-21 -13H21V13H-21ZM-20 -5H20M-14 6H-6",
+        "chart": "M-15 14V3M0 14v-29M15 14v-20",
+        "trend": "M-20 14l12 -19 10 9 18 -20m-12 0h12v12",
+        "camera": "M-21 -10H-9L-6 -16H6L9 -10H21V15H-21ZM8 2a8 8 0 1 1 -16 0a8 8 0 1 1 16 0",
+        "search": "M9 7l12 12M12 -4a14 14 0 1 1 -28 0a14 14 0 1 1 28 0",
+        "map": "M-20 -11L-7 -17L7 -11L20 -17V11L7 17L-7 11L-20 17ZM-7 -17V11M7 -11V17",
+        "video": "M-20 -13H6V13H-20ZM6 -4L20 -12V12L6 4",
+        "wave": "M-24 0h10l6 -16 11 32 8 -21 5 5h8",
+        "chat": "M-19 -15H19V9H-5L-15 18V9H-19ZM-10 -6H10M-10 1H4",
+        "list": "M-18 -12h2M-18 0h2M-18 12h2M-6 -12H18M-6 0H18M-6 12H18",
+        "nodes": "M-15 0L0 -14L15 0L0 14ZM-15 0H15M0 -14V14",
+        "report": "M-14 -18H6L14 -10V18H-14ZM-7 -6H4M-7 1H7M-7 8H2",
+        "train": "M-15 12V-13Q-15 -18 -9 -18H9Q15 -18 15 -13V12ZM-15 -2H15M-9 5h2M7 5h2M-8 12l-6 7M8 12l6 7",
+        "seat": "M-13 -4V-17H13V-4M-19 -3V11H19V-3M-13 11V17M13 11V17M-12 3H12",
+        "ticket": "M-21 -13H21V-5a5 5 0 0 0 0 10V13H-21V5a5 5 0 0 0 0 -10ZM7 -13v4M7 -2v4M7 9v4",
+        "user": "M8 -9a8 8 0 1 1 -16 0a8 8 0 1 1 16 0M-17 17Q-17 4 0 4Q17 4 17 17",
+        "alert": "M-16 11h32l-4 -8v-7a12 12 0 0 0 -24 0v7ZM-3 16h6",
+        "download": "M-19 -4v18h38V-4M0 -18v22l-8 -8M0 4l8 -8",
+        "check": "M-18 0l12 12 24 -26",
+        "index": "M-18 -12h36M-18 0h36M-18 12h36",
+        "rank": "M-18 -12h36M-18 0h24M-18 12h12"
+    }
+    cards = [
+        ('lineguard', 'LineGuard', ["Sensors","Forecast","Alert"], ["wave","trend","alert"]),
+        ('strata', 'Strata', ["Ingest","Validate","Report"], ["download","check","chart"]),
+        ('sift', 'Sift', ["Query","Index","Rank"], ["search","index","rank"]),
+        ('ledgerflow', 'LedgerFlow', ["Payments","Cash flow","Forecast"], ["payment","chart","trend"]),
+        ('pench', 'Pench Eye', ["Camera trap","Review","Map"], ["camera","search","map"]),
+        ('shiksha', 'Shiksha Netra', ["Lesson","Analysis","Feedback"], ["video","wave","chat"]),
+        ('genathon', 'Genathon', ["Symptoms","Model","Prediction"], ["list","nodes","report"]),
+        ('seats', 'Seat Manager', ["Train","Seat","Ticket"], ["train","seat","ticket"]),
+        ('eclipse', 'Eclipse', ["Patient","Records","Dashboard"], ["user","report","chart"]),
+    ]
+    for i,(slug,name,steps,symbols) in enumerate(cards,1):
+        size = 36 if len(name)<10 else (32 if len(name)<=11 else 27)
+        s=label(32,47,f'{i:02d}' if slug!='eclipse' else '09 / FORK',17,'m')
+        s+=label(31,96,name,size,'','font-weight="bold" letter-spacing="-0.7"')
         s+=line('M235 28V110','#48271b',1)
-        for j in range(3):
+        for j,(step,symbol) in enumerate(zip(steps,symbols)):
             x=350+j*245
             if j<2:
                 d=f'M{x+38} 54h169'
-                s+=line(d,'#533021')+line(d,'#ff9266',4,f'class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-{6-j*2.45}s"')
-            shapes=['M-24 0h10l6 -16 11 32 8 -21 5 5h8','M-20 14l12 -19 10 9 18 -20m-12 0h12v12','M-16 11h32l-4 -8v-7a12 12 0 0 0 -24 0v7ZM-3 16h6','M-19 -4v18h38V-4M0 -18v22l-8 -8M0 4l8 -8','M-18 0l12 12 24 -26','M-15 14V3M0 14v-29M15 14v-20','M9 7l12 12M12 -4a14 14 0 1 1 -28 0a14 14 0 1 1 28 0','M-18 -12h36M-18 0h36M-18 12h36','M-18 -12h36M-18 0h24M-18 12h12']
-            s+=line(shapes[i*3+j],'#ff7944',3,f'transform="translate({x} 54)"')+label(x,108,steps[j],24,'','text-anchor="middle"')
-        save(name.lower(),138,s)
+                delay=(i*.43-j*2.45)%6
+                s+=line(d,'#533021')+line(d,'#ff9266',4,f'class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-{delay:.2f}s"')
+            s+=line(icons[symbol],'#ff7944',3,f'transform="translate({x} 54)"')
+            s+=label(x,108,step,24,'','text-anchor="middle"')
+        save(slug,138,s)
+
 def extras():
     for name,txt,path in [('linkedin','LinkedIn','M0 0v13M0 -6v.1M7 0v13M7 6q10 -13 10 0v7'),('github','Repositories','M-3 -7h8l4 4h12v17H-3Z'),('stars','Stars','M8 -9l4 8 9 1-7 6 2 9-8 -4-8 4 2-9-7-6 9-1Z')]:
         save(name,52,line(path,'#ff7847',3,'class="fade" transform="translate(21 23)"')+label(58,33,txt,20),75+len(txt)*11)
