@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="82" viewBox="0 0 960 82">
+<style>
+text{fill:#f4f8ff;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#a0caff}
+.s{fill:#c2cbdb}
+.a{fill:#508eff}
+.fade{animation:fade 3s ease-in-out infinite alternate}
+.flow{animation:flow 8s linear infinite}
+.rise{animation:rise 1.3s cubic-bezier(.22,.65,.3,1) backwards;transform-box:fill-box;transform-origin:bottom}
+@keyframes rise{from{transform:scaleY(.05);opacity:.2}}
+@keyframes fade{to{opacity:.42}}
+@keyframes flow{to{stroke-dashoffset:-600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
+</style>
+<rect width="960" height="82" rx="18" fill="#070e20"/><path d="M44 41H370M590 41H916" stroke="#122b5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M44 41H370M590 41H916" stroke="#508eff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="10 590"/><text x="480" y="49" font-size="23" class="m" text-anchor="middle">&lt; / 1ACEN &gt;</text></svg>

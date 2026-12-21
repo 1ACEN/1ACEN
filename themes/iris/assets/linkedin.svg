@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="163" height="52" viewBox="0 0 163 52">
+<style>
+text{fill:#faf6ff;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#ddbcff}
+.s{fill:#cdc6d7}
+.a{fill:#ad79ff}
+.fade{animation:fade 3s ease-in-out infinite alternate}
+.flow{animation:flow 8s linear infinite}
+.rise{animation:rise 1.3s cubic-bezier(.22,.65,.3,1) backwards;transform-box:fill-box;transform-origin:bottom}
+@keyframes rise{from{transform:scaleY(.05);opacity:.2}}
+@keyframes fade{to{opacity:.42}}
+@keyframes flow{to{stroke-dashoffset:-600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
+</style>
+<rect width="163" height="52" rx="18" fill="#0f0a1b"/><path d="M0 0v13M0 -6v.1M7 0v13M7 6q10 -13 10 0v7" stroke="#ddbcff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="fade" transform="translate(21 23)"/><text x="58" y="33" font-size="20" class="" >LinkedIn</text></svg>
