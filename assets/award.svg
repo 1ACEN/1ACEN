@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="78" viewBox="0 0 960 78">
+<style>
+text{fill:#fff7f3;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#ff9369}
+.s{fill:#dbc6be}
+.a{fill:#ff591f}
+.fade{animation:fade 3s ease-in-out infinite alternate}
+.flow{animation:flow 8s linear infinite}
+.rise{animation:rise 1.3s cubic-bezier(.22,.65,.3,1) backwards;transform-box:fill-box;transform-origin:bottom}
+@keyframes rise{from{transform:scaleY(.05);opacity:.2}}
+@keyframes fade{to{opacity:.42}}
+@keyframes flow{to{stroke-dashoffset:-600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
+</style>
+<rect width="960" height="78" rx="18" fill="#100b0a"/><text x="36" y="53" font-size="31" class="m" >02</text><text x="91" y="52" font-size="24" class="" >/  Second place</text><text x="924" y="52" font-size="24" class="" text-anchor="end">Genathon 3.0   ·   Tantrafiesta ’25</text><path d="M38 69h884" stroke="#ff591f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="80 520"/></svg>

@@ -1,0 +1,12 @@
+**White to move** · Select a move, then submit the prefilled public issue. Refresh after the action finishes.
+
+- **a2**  [a3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20a2a3&body=Play%20this%20move.) · [a4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20a2a4&body=Play%20this%20move.)
+- **b1**  [Na3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20b1a3&body=Play%20this%20move.) · [Nc3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20b1c3&body=Play%20this%20move.)
+- **b2**  [b3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20b2b3&body=Play%20this%20move.) · [b4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20b2b4&body=Play%20this%20move.)
+- **c2**  [c3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20c2c3&body=Play%20this%20move.) · [c4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20c2c4&body=Play%20this%20move.)
+- **d2**  [d3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20d2d3&body=Play%20this%20move.) · [d4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20d2d4&body=Play%20this%20move.)
+- **e2**  [e3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20e2e3&body=Play%20this%20move.) · [e4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20e2e4&body=Play%20this%20move.)
+- **f2**  [f3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20f2f3&body=Play%20this%20move.) · [f4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20f2f4&body=Play%20this%20move.)
+- **g1**  [Nf3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20g1f3&body=Play%20this%20move.) · [Nh3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20g1h3&body=Play%20this%20move.)
+- **g2**  [g3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20g2g3&body=Play%20this%20move.) · [g4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20g2g4&body=Play%20this%20move.)
+- **h2**  [h3](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20h2h3&body=Play%20this%20move.) · [h4](https://github.com/1ACEN/1ACEN/issues/new?title=Chess%20c308f449f0a9%20h2h4&body=Play%20this%20move.)
