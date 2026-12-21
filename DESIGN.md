@@ -4,9 +4,15 @@
 
 |Palette|Theme|Accent|Background|
 |---|---|---|---|
-|Ember|christmas|#ef4444|#110d10|
-|Lagoon|aurora|#2dd4bf|#071516|
-|Iris|midnight|#818cf8|#0d0e19|
+|Ember|satan|#ff4500|#100b0a|
+|Neon|neon|#38bdf8|#07121b|
+|Zen|zen|#66bb6a|#09130e|
+
+## Theme previews
+
+![neon](previews/neon.svg)
+
+![zen](previews/zen.svg)
 
 ## Design references
 

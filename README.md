@@ -17,12 +17,12 @@ Searches over 10,000 documentation entries and uses a SIEVE cache for repeat que
 
 ### GitHub activity
 
-<img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=1ACEN&amp;theme=christmas&amp;style=snake" alt="Animated contribution history for 1ACEN">
+<img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=1ACEN&amp;theme=satan&amp;style=snake" alt="Animated contribution history for 1ACEN">
 
 <details>
 <summary>Stats and languages</summary>
 
-<img width="100%" src="https://www.gitskins.com/api/section/stats?username=1ACEN&amp;theme=christmas" alt="GitHub statistics for 1ACEN">
-<img width="100%" src="https://www.gitskins.com/api/section/stack?username=1ACEN&amp;theme=christmas" alt="Language usage across public repositories">
+<img width="100%" src="https://www.gitskins.com/api/section/stats?username=1ACEN&amp;theme=satan" alt="GitHub statistics for 1ACEN">
+<img width="100%" src="https://www.gitskins.com/api/section/stack?username=1ACEN&amp;theme=satan" alt="Language usage across public repositories">
 
 </details>
