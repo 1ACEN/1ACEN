@@ -1,8 +1,8 @@
-<img width="100%" src="./assets/signal.svg" alt="Mudit Chourasiya · 1ACEN · IIIT Nagpur · Machine learning, data engineering and search">
+<img width="100%" src="./assets/signal.svg?v=ember" alt="Mudit Chourasiya · 1ACEN · IIIT Nagpur · Machine learning, data engineering and search">
 
 I build tools that help people investigate sensor alerts, decide whether data is ready to use, and search technical documentation.
 
-<img width="100%" src="./assets/tools.svg" alt="Python, SQL, Spark, Databricks, PostgreSQL and Docker">
+<img width="100%" src="./assets/tools.svg?v=ember" alt="Python, SQL, Spark, Databricks, PostgreSQL and Docker">
 
 ### Selected work
 
@@ -17,12 +17,11 @@ Searches over 10,000 documentation entries and uses a SIEVE cache for repeat que
 
 ### GitHub activity
 
-<img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=1ACEN&amp;theme=satan&amp;style=snake" alt="Animated contribution history for 1ACEN">
+<img width="100%" src="https://www.gitskins.com/api/section/stats?username=1ACEN&amp;theme=satan" alt="GitHub statistics for 1ACEN">
 
 <details>
-<summary>Stats and languages</summary>
+<summary>Language breakdown</summary>
 
-<img width="100%" src="https://www.gitskins.com/api/section/stats?username=1ACEN&amp;theme=satan" alt="GitHub statistics for 1ACEN">
 <img width="100%" src="https://www.gitskins.com/api/section/stack?username=1ACEN&amp;theme=satan" alt="Language usage across public repositories">
 
 </details>
