@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="138" viewBox="0 0 960 138">
+<style>
+text{fill:#effcff;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#8eeaff}
+.s{fill:#bdd0d7}
+.a{fill:#28d6ff}
+.fade{animation:fade 3s ease-in-out infinite alternate}
+.flow{animation:flow 8s linear infinite}
+.rise{animation:rise 1.3s cubic-bezier(.22,.65,.3,1) backwards;transform-box:fill-box;transform-origin:bottom}
+@keyframes rise{from{transform:scaleY(.05);opacity:.2}}
+@keyframes fade{to{opacity:.42}}
+@keyframes flow{to{stroke-dashoffset:-600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
+</style>
+<rect width="960" height="138" rx="18" fill="#031219"/><text x="32" y="47" font-size="17" class="m" >05</text><text x="31" y="96" font-size="36" class="" font-weight="bold" letter-spacing="-0.7">Pench Eye</text><path d="M235 28V110" stroke="#0b3647" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#0b3647" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#8eeaff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-2.15s"/><path d="M-21 -10H-9L-6 -16H6L9 -10H21V15H-21ZM8 2a8 8 0 1 1 -16 0a8 8 0 1 1 16 0" stroke="#4cddff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(350 54)"/><text x="350" y="108" font-size="24" class="" text-anchor="middle">Camera trap</text><path d="M633 54h169" stroke="#0b3647" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M633 54h169" stroke="#8eeaff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-5.70s"/><path d="M9 7l12 12M12 -4a14 14 0 1 1 -28 0a14 14 0 1 1 28 0" stroke="#4cddff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(595 54)"/><text x="595" y="108" font-size="24" class="" text-anchor="middle">Review</text><path d="M-20 -11L-7 -17L7 -11L20 -17V11L7 17L-7 11L-20 17ZM-7 -17V11M7 -11V17" stroke="#4cddff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(840 54)"/><text x="840" y="108" font-size="24" class="" text-anchor="middle">Map</text></svg>

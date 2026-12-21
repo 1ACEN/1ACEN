@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="138" viewBox="0 0 960 138">
+<style>
+text{fill:#f0fff7;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#93f6c7}
+.s{fill:#bfd3ca}
+.a{fill:#39e69b}
+.fade{animation:fade 3s ease-in-out infinite alternate}
+.flow{animation:flow 8s linear infinite}
+.rise{animation:rise 1.3s cubic-bezier(.22,.65,.3,1) backwards;transform-box:fill-box;transform-origin:bottom}
+@keyframes rise{from{transform:scaleY(.05);opacity:.2}}
+@keyframes fade{to{opacity:.42}}
+@keyframes flow{to{stroke-dashoffset:-600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
+</style>
+<rect width="960" height="138" rx="18" fill="#06130e"/><text x="32" y="47" font-size="17" class="m" >09 / FORK</text><text x="31" y="96" font-size="36" class="" font-weight="bold" letter-spacing="-0.7">Eclipse</text><path d="M235 28V110" stroke="#113929" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#113929" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#93f6c7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-3.87s"/><path d="M8 -9a8 8 0 1 1 -16 0a8 8 0 1 1 16 0M-17 17Q-17 4 0 4Q17 4 17 17" stroke="#58ecaa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(350 54)"/><text x="350" y="108" font-size="24" class="" text-anchor="middle">Patient</text><path d="M633 54h169" stroke="#113929" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M633 54h169" stroke="#93f6c7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-1.42s"/><path d="M-14 -18H6L14 -10V18H-14ZM-7 -6H4M-7 1H7M-7 8H2" stroke="#58ecaa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(595 54)"/><text x="595" y="108" font-size="24" class="" text-anchor="middle">Records</text><path d="M-15 14V3M0 14v-29M15 14v-20" stroke="#58ecaa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(840 54)"/><text x="840" y="108" font-size="24" class="" text-anchor="middle">Dashboard</text></svg>

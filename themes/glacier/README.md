@@ -2,7 +2,7 @@
 
 <img width="100%" src="./assets/identity.svg" alt="Mudit Chourasiya · IIIT Nagpur · Machine learning, data engineering and software development">
 
-I build tools for industrial forecasting, data quality and search. My projects explore what happens between a sensor reading and a decision.
+I build search engines and data tools. My projects help people investigate sensor alerts, trace cash flow and review wildlife sightings.
 
 <a href="https://www.linkedin.com/in/mudit-chourasiya-355544325/"><img height="34" src="./assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://github.com/1ACEN?tab=repositories"><img height="34" src="./assets/github.svg" alt="Repositories"></a> <a href="https://github.com/1ACEN?tab=stars"><img height="34" src="./assets/stars.svg" alt="GitHub stars"></a>
 
@@ -29,7 +29,36 @@ I build tools for industrial forecasting, data quality and search. My projects e
 
 <a href="https://sift-hbb5.onrender.com/"><img width="100%" src="./assets/sift.svg" alt="Sift · Query, index lookup and ranking"></a>
 
-**[Try Sift ↗](https://sift-hbb5.onrender.com/)** searches over 10,000 documentation entries and uses a SIEVE cache for repeat queries.
+**[Sift ↗](https://sift-hbb5.onrender.com/)** searches over 10,000 documentation entries and uses a SIEVE cache for repeat queries.
+
+<a href="https://github.com/1ACEN/LedgerFlow"><img width="100%" src="./assets/ledgerflow.svg" alt="LedgerFlow · Payments → Cash flow → Forecast"></a>
+
+**[LedgerFlow ↗](https://github.com/1ACEN/LedgerFlow)** lets finance teams compare forecast and actual cash flow, then drill into individual transactions. The demo starts with synthetic data.
+
+<a href="https://github.com/1ACEN/Pench_Eye"><img width="100%" src="./assets/pench.svg" alt="Pench Eye · Camera trap → Review → Map"></a>
+
+**[Pench Eye ↗](https://github.com/1ACEN/Pench_Eye)** helps reviewers sort camera-trap images and map wildlife sightings. The demo simulates tiger identification.
+
+<details>
+<summary>More projects · Education, health and transport</summary>
+
+<a href="https://github.com/1ACEN/shikshaNetra-ml"><img width="100%" src="./assets/shiksha.svg" alt="Shiksha Netra · Lesson → Analysis → Feedback"></a>
+
+**[Shiksha Netra ↗](https://github.com/1ACEN/shikshaNetra-ml)** turns a recorded lesson into coaching feedback using speech, gestures and the transcript.
+
+<a href="https://github.com/1ACEN/Genathon-disease-prediction"><img width="100%" src="./assets/genathon.svg" alt="Genathon · Symptoms → Model → Prediction"></a>
+
+**[Genathon ↗](https://github.com/1ACEN/Genathon-disease-prediction)** is a Flask prototype that converts selected symptoms into model inputs and displays a predicted disease label.
+
+<a href="https://github.com/1ACEN/Seat-Management"><img width="100%" src="./assets/seats.svg" alt="Seat Manager · Train → Seat → Ticket"></a>
+
+**[Seat Management ↗](https://github.com/1ACEN/Seat-Management)** is a Java train booking app with seat selection, ticketing and optional MySQL authentication.
+
+<a href="https://github.com/1ACEN/Do-not-exist"><img width="100%" src="./assets/eclipse.svg" alt="Eclipse · Patient → Records → Dashboard"></a>
+
+**[Healthcare Eclipse ↗](https://github.com/1ACEN/Do-not-exist)** is a fork of [Vikas345saini’s project](https://github.com/Vikas345saini/Do-not-exist) with separate patient and doctor dashboards.
+
+</details>
 
 ### Achievement
 

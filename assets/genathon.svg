@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="138" viewBox="0 0 960 138">
+<style>
+text{fill:#fff7f3;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#ff9369}
+.s{fill:#dbc6be}
+.a{fill:#ff591f}
+.fade{animation:fade 3s ease-in-out infinite alternate}
+.flow{animation:flow 8s linear infinite}
+.rise{animation:rise 1.3s cubic-bezier(.22,.65,.3,1) backwards;transform-box:fill-box;transform-origin:bottom}
+@keyframes rise{from{transform:scaleY(.05);opacity:.2}}
+@keyframes fade{to{opacity:.42}}
+@keyframes flow{to{stroke-dashoffset:-600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
+</style>
+<rect width="960" height="138" rx="18" fill="#100b0a"/><text x="32" y="47" font-size="17" class="m" >07</text><text x="31" y="96" font-size="36" class="" font-weight="bold" letter-spacing="-0.7">Genathon</text><path d="M235 28V110" stroke="#48271b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#533021" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#ff9266" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-3.01s"/><path d="M-18 -12h2M-18 0h2M-18 12h2M-6 -12H18M-6 0H18M-6 12H18" stroke="#ff7944" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(350 54)"/><text x="350" y="108" font-size="24" class="" text-anchor="middle">Symptoms</text><path d="M633 54h169" stroke="#533021" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M633 54h169" stroke="#ff9266" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-0.56s"/><path d="M-15 0L0 -14L15 0L0 14ZM-15 0H15M0 -14V14" stroke="#ff7944" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(595 54)"/><text x="595" y="108" font-size="24" class="" text-anchor="middle">Model</text><path d="M-14 -18H6L14 -10V18H-14ZM-7 -6H4M-7 1H7M-7 8H2" stroke="#ff7944" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(840 54)"/><text x="840" y="108" font-size="24" class="" text-anchor="middle">Prediction</text></svg>

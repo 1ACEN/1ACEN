@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="138" viewBox="0 0 960 138">
+<style>
+text{fill:#faf6ff;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#ddbcff}
+.s{fill:#cdc6d7}
+.a{fill:#ad79ff}
+.fade{animation:fade 3s ease-in-out infinite alternate}
+.flow{animation:flow 8s linear infinite}
+.rise{animation:rise 1.3s cubic-bezier(.22,.65,.3,1) backwards;transform-box:fill-box;transform-origin:bottom}
+@keyframes rise{from{transform:scaleY(.05);opacity:.2}}
+@keyframes fade{to{opacity:.42}}
+@keyframes flow{to{stroke-dashoffset:-600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
+</style>
+<rect width="960" height="138" rx="18" fill="#0f0a1b"/><text x="32" y="47" font-size="17" class="m" >08</text><text x="31" y="96" font-size="27" class="" font-weight="bold" letter-spacing="-0.7">Seat Manager</text><path d="M235 28V110" stroke="#2d1d49" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#2d1d49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M388 54h169" stroke="#ddbcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-3.44s"/><path d="M-15 12V-13Q-15 -18 -9 -18H9Q15 -18 15 -13V12ZM-15 -2H15M-9 5h2M7 5h2M-8 12l-6 7M8 12l6 7" stroke="#be90ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(350 54)"/><text x="350" y="108" font-size="24" class="" text-anchor="middle">Train</text><path d="M633 54h169" stroke="#2d1d49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M633 54h169" stroke="#ddbcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-0.99s"/><path d="M-13 -4V-17H13V-4M-19 -3V11H19V-3M-13 11V17M13 11V17M-12 3H12" stroke="#be90ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(595 54)"/><text x="595" y="108" font-size="24" class="" text-anchor="middle">Seat</text><path d="M-21 -13H21V-5a5 5 0 0 0 0 10V13H-21V5a5 5 0 0 0 0 -10ZM7 -13v4M7 -2v4M7 9v4" stroke="#be90ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(840 54)"/><text x="840" y="108" font-size="24" class="" text-anchor="middle">Ticket</text></svg>
