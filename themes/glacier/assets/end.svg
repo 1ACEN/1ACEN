@@ -12,4 +12,4 @@ text{fill:#effcff;font-family:Arial,sans-serif}
 @keyframes flow{to{stroke-dashoffset:-600}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
 </style>
-<rect width="960" height="82" rx="18" fill="#031219"/><path d="M44 41H370M590 41H916" stroke="#0b3647" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M44 41H370M590 41H916" stroke="#28d6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="10 590"/><text x="480" y="49" font-size="23" class="m" text-anchor="middle">&lt; / 1ACEN &gt;</text></svg>
+<rect width="960" height="82" rx="18" fill="#000000"/><path d="M44 41H370M590 41H916" stroke="#0b3647" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M44 41H370M590 41H916" stroke="#28d6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="10 590"/><text x="480" y="49" font-size="23" class="m" text-anchor="middle">&lt; / 1ACEN &gt;</text></svg>

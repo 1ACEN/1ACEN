@@ -12,4 +12,4 @@ text{fill:#f0fff7;font-family:Arial,sans-serif}
 @keyframes flow{to{stroke-dashoffset:-600}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
 </style>
-<rect width="960" height="78" rx="18" fill="#06130e"/><text x="36" y="53" font-size="31" class="m" >02</text><text x="91" y="52" font-size="24" class="" >/  Second place</text><text x="924" y="52" font-size="24" class="" text-anchor="end">Genathon 3.0   ·   Tantrafiesta ’25</text><path d="M38 69h884" stroke="#39e69b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="80 520"/></svg>
+<rect width="960" height="78" rx="18" fill="#000000"/><text x="36" y="53" font-size="31" class="m" >02</text><text x="91" y="52" font-size="24" class="" >/  Second place</text><text x="924" y="52" font-size="24" class="" text-anchor="end">Genathon 3.0   ·   Tantrafiesta ’25</text><path d="M38 69h884" stroke="#39e69b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow" stroke-dasharray="80 520"/></svg>

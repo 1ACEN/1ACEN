@@ -12,4 +12,4 @@ text{fill:#faf6ff;font-family:Arial,sans-serif}
 @keyframes flow{to{stroke-dashoffset:-600}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
 </style>
-<rect width="207" height="52" rx="18" fill="#0f0a1b"/><path d="M-3 -7h8l4 4h12v17H-3Z" stroke="#ddbcff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="fade" transform="translate(21 23)"/><text x="58" y="33" font-size="20" class="" >Repositories</text></svg>
+<rect width="207" height="52" rx="18" fill="#000000"/><path d="M-3 -7h8l4 4h12v17H-3Z" stroke="#ddbcff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="fade" transform="translate(21 23)"/><text x="58" y="33" font-size="20" class="" >Repositories</text></svg>
