@@ -3,7 +3,7 @@ from math import sin,cos,pi
 from html import escape
 from xml.etree import ElementTree
 
-accent, bg = '#ff591f', '#100b0a'
+accent, bg = '#ff591f', '#000000'
 def save(name,h,body,w=960):
     data=f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 <style>

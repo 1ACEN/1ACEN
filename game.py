@@ -23,7 +23,7 @@ def apply(board,round_id,title):
 
 def render(board,round_id):
     last=board.peek() if board.move_stack else None
-    svg=chess.svg.board(board,lastmove=last,size=480,colors={'square light':'#ffdec8','square dark':'#a14220','square light lastmove':'#ff9a58','square dark lastmove':'#ff702d','margin':'#100b0a','coord':'#fff4ed'})
+    svg=chess.svg.board(board,lastmove=last,size=480,colors={'square light':'#ffdec8','square dark':'#a14220','square light lastmove':'#ff9a58','square dark lastmove':'#ff702d','margin':'#000000','coord':'#fff4ed'})
     Path('assets/chess.svg').write_text(svg)
     def link(move,txt):
         title=quote('Chess '+state(board,round_id)+' '+move)

@@ -6,6 +6,9 @@ on:
   push:
     branches: [main]
     paths: ['.github/workflows/snake.yml']
+concurrency:
+  group: profile-render
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -14,6 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: 1ACEN
@@ -22,9 +27,22 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          path = Path('assets/activity.svg')
+          svg = path.read_text()
+          x,y,w,h = map(float, ET.fromstring(svg).attrib['viewBox'].split())
+          rect = f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" rx="16" fill="#000000"/>'
+          start = svg.index('>', svg.index('<svg')) + 1
+          svg = svg[:start] + rect + svg[start:]
+          ET.fromstring(svg)
+          path.write_text(svg)
+          PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/activity.svg
           git diff --cached --quiet && exit 0
           git commit -m "Refresh public contribution animation"
+          git pull --rebase origin main
           git push
