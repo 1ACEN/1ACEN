@@ -1,6 +1,6 @@
 # Choose a profile palette
 
-Select a banner to open the full animated preview. [Current Ember profile](https://github.com/1ACEN)
+Select a banner to open the full animated preview. [Current Universe profile](https://github.com/1ACEN)
 
 ### [Crimson](crimson/README.md)
 
