@@ -1,8 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="207" height="52" viewBox="0 0 207 52">
 <style>
-text{fill:#f4f8ff;font-family:Arial,sans-serif}
-.m{font-family:monospace;letter-spacing:1px;fill:#a0caff}
-.s{fill:#c2cbdb}
+
+.twinkle{animation:twinkle 4.7s ease-in-out infinite alternate}
+.drift{animation:drift 11s ease-in-out infinite alternate}
+.breathe{animation:breathe 7s ease-in-out infinite alternate}
+.float{animation:float 6s ease-in-out infinite alternate}
+.orbit{transform-origin:0 0;animation:orbit 19s linear infinite}
+.trace{animation:trace 13s linear infinite}
+.signal{animation:signal 3.8s linear infinite}
+@keyframes signal{to{stroke-dashoffset:-141}}
+.secondary{opacity:0}
+@keyframes twinkle{from{opacity:.27}to{opacity:1}}
+@keyframes drift{from{transform:translate(-14px,-6px)}to{transform:translate(15px,8px)}}
+@keyframes breathe{from{opacity:.62}to{opacity:1}}
+@keyframes float{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes trace{to{stroke-dashoffset:-1200}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.secondary{display:none}}
+
+text{fill:#fafcff;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#8bb4ff}
+.s{fill:#d9e6ff}
 .a{fill:#508eff}
 .fade{animation:fade 3s ease-in-out infinite alternate}
 .flow{animation:flow 8s linear infinite}
@@ -12,4 +30,5 @@ text{fill:#f4f8ff;font-family:Arial,sans-serif}
 @keyframes flow{to{stroke-dashoffset:-600}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
 </style>
-<rect width="207" height="52" rx="18" fill="#000000"/><path d="M-3 -7h8l4 4h12v17H-3Z" stroke="#a0caff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="fade" transform="translate(21 23)"/><text x="58" y="33" font-size="20" class="" >Repositories</text></svg>
+<defs><linearGradient id="prism" ><stop offset="0.000" stop-color="#538ffc"/><stop offset="0.167" stop-color="#3b80ff"/><stop offset="0.333" stop-color="#bed5ff"/><stop offset="0.500" stop-color="#2673ff"/><stop offset="0.667" stop-color="#2673ff"/><stop offset="0.833" stop-color="#689dff"/><stop offset="1.000" stop-color="#4184ff"/></linearGradient><linearGradient id="ring" ><stop offset="0.000" stop-color="#347cff"/><stop offset="0.167" stop-color="#5a94ff"/><stop offset="0.333" stop-color="#d1e1ff"/><stop offset="0.500" stop-color="#6a9fff"/><stop offset="0.667" stop-color="#88b2ff"/><stop offset="0.833" stop-color="#5893ff"/><stop offset="1.000" stop-color="#5591ff"/></linearGradient><linearGradient id="edge" ><stop offset="0.000" stop-color="#1b2230"/><stop offset="0.333" stop-color="#404c61"/><stop offset="0.667" stop-color="#212a39"/><stop offset="1.000" stop-color="#34415a"/></linearGradient><radialGradient id="h0"><stop stop-color="#367dff"/><stop offset=".42" stop-color="#367dff" stop-opacity=".34"/><stop offset="1" stop-color="#367dff" stop-opacity="0"/></radialGradient><radialGradient id="h1"><stop stop-color="#276ded"/><stop offset=".42" stop-color="#276ded" stop-opacity=".34"/><stop offset="1" stop-color="#276ded" stop-opacity="0"/></radialGradient><radialGradient id="h2"><stop stop-color="#2975ff"/><stop offset=".42" stop-color="#2975ff" stop-opacity=".34"/><stop offset="1" stop-color="#2975ff" stop-opacity="0"/></radialGradient><radialGradient id="h3"><stop stop-color="#6098ff"/><stop offset=".42" stop-color="#6098ff" stop-opacity=".34"/><stop offset="1" stop-color="#6098ff" stop-opacity="0"/></radialGradient><radialGradient id="h4"><stop stop-color="#508eff"/><stop offset=".42" stop-color="#508eff" stop-opacity=".34"/><stop offset="1" stop-color="#508eff" stop-opacity="0"/></radialGradient><radialGradient id="h5"><stop stop-color="#edf3ff"/><stop offset=".42" stop-color="#edf3ff" stop-opacity=".34"/><stop offset="1" stop-color="#edf3ff" stop-opacity="0"/></radialGradient></defs><clipPath id="panel"><rect width="207" height="52" rx="18"/></clipPath>
+<g clip-path="url(#panel)"><rect width="207" height="52" fill="#000000"/><path d="M105 14h.1" stroke="#90a5ca" stroke-width="1.0" stroke-linecap="round" class="twinkle" style="animation-delay:-0.0s"/><path d="M94 37h.1" stroke="#aec7f5" stroke-width="1.38" stroke-linecap="round" class="twinkle" style="animation-delay:-2.4s"/><path d="M187 44h.1" stroke="#ffffff" stroke-width="1.76" stroke-linecap="round" class="twinkle" style="animation-delay:-4.8s"/><path d="M66 21h.1" stroke="#c6daff" stroke-width="2.14" stroke-linecap="round" class="twinkle" style="animation-delay:-7.199999999999999s"/><ellipse cx="182.16" cy="0" rx="74.52" ry="48.879999999999995" fill="url(#h3)" opacity="0.29"/><ellipse cx="26.91" cy="52" rx="60.029999999999994" ry="47.84" fill="url(#h1)" opacity="0.21"/><path d="M-3 -7h8l4 4h12v17H-3Z" stroke="#a0caff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="fade" transform="translate(21 23)"/><text x="58" y="33" font-size="20" class="" >Repositories</text></g></svg>

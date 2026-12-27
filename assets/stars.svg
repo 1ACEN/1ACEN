@@ -1,8 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="130" height="52" viewBox="0 0 130 52">
 <style>
-text{fill:#fff7f3;font-family:Arial,sans-serif}
-.m{font-family:monospace;letter-spacing:1px;fill:#ff9369}
-.s{fill:#dbc6be}
+
+.twinkle{animation:twinkle 4.7s ease-in-out infinite alternate}
+.drift{animation:drift 11s ease-in-out infinite alternate}
+.breathe{animation:breathe 7s ease-in-out infinite alternate}
+.float{animation:float 6s ease-in-out infinite alternate}
+.orbit{transform-origin:0 0;animation:orbit 19s linear infinite}
+.trace{animation:trace 13s linear infinite}
+.signal{animation:signal 3.8s linear infinite}
+@keyframes signal{to{stroke-dashoffset:-141}}
+.secondary{opacity:0}
+@keyframes twinkle{from{opacity:.27}to{opacity:1}}
+@keyframes drift{from{transform:translate(-14px,-6px)}to{transform:translate(15px,8px)}}
+@keyframes breathe{from{opacity:.62}to{opacity:1}}
+@keyframes float{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes trace{to{stroke-dashoffset:-1200}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.secondary{display:none}}
+
+text{fill:#fffaff;font-family:Arial,sans-serif}
+.m{font-family:monospace;letter-spacing:1px;fill:#ffbd8b}
+.s{fill:#dcd9ff}
 .a{fill:#ff591f}
 .fade{animation:fade 3s ease-in-out infinite alternate}
 .flow{animation:flow 8s linear infinite}
@@ -12,4 +30,5 @@ text{fill:#fff7f3;font-family:Arial,sans-serif}
 @keyframes flow{to{stroke-dashoffset:-600}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.other{display:none}.primary{clip-path:none!important}}
 </style>
-<rect width="130" height="52" rx="18" fill="#000000"/><path d="M8 -9l4 8 9 1-7 6 2 9-8 -4-8 4 2-9-7-6 9-1Z" stroke="#ff7847" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="fade" transform="translate(21 23)"/><text x="58" y="33" font-size="20" class="" >Stars</text></svg>
+<defs><linearGradient id="prism" ><stop offset="0.000" stop-color="#7453fc"/><stop offset="0.167" stop-color="#3bb6ff"/><stop offset="0.333" stop-color="#fff3be"/><stop offset="0.500" stop-color="#ff9126"/><stop offset="0.667" stop-color="#ff2662"/><stop offset="0.833" stop-color="#a568ff"/><stop offset="1.000" stop-color="#41f6ff"/></linearGradient><linearGradient id="ring" ><stop offset="0.000" stop-color="#ff3457"/><stop offset="0.167" stop-color="#ffd65a"/><stop offset="0.333" stop-color="#fffbd1"/><stop offset="0.500" stop-color="#6affff"/><stop offset="0.667" stop-color="#8988ff"/><stop offset="0.833" stop-color="#ff5897"/><stop offset="1.000" stop-color="#ffbc55"/></linearGradient><linearGradient id="edge" ><stop offset="0.000" stop-color="#1f1b30"/><stop offset="0.333" stop-color="#584061"/><stop offset="0.667" stop-color="#212139"/><stop offset="1.000" stop-color="#34475a"/></linearGradient><radialGradient id="h0"><stop stop-color="#3659ff"/><stop offset=".42" stop-color="#3659ff" stop-opacity=".34"/><stop offset="1" stop-color="#3659ff" stop-opacity="0"/></radialGradient><radialGradient id="h1"><stop stop-color="#ed2762"/><stop offset=".42" stop-color="#ed2762" stop-opacity=".34"/><stop offset="1" stop-color="#ed2762" stop-opacity="0"/></radialGradient><radialGradient id="h2"><stop stop-color="#ff9529"/><stop offset=".42" stop-color="#ff9529" stop-opacity=".34"/><stop offset="1" stop-color="#ff9529" stop-opacity="0"/></radialGradient><radialGradient id="h3"><stop stop-color="#9960ff"/><stop offset=".42" stop-color="#9960ff" stop-opacity=".34"/><stop offset="1" stop-color="#9960ff" stop-opacity="0"/></radialGradient><radialGradient id="h4"><stop stop-color="#50e8ff"/><stop offset=".42" stop-color="#50e8ff" stop-opacity=".34"/><stop offset="1" stop-color="#50e8ff" stop-opacity="0"/></radialGradient><radialGradient id="h5"><stop stop-color="#fff9ed"/><stop offset=".42" stop-color="#fff9ed" stop-opacity=".34"/><stop offset="1" stop-color="#fff9ed" stop-opacity="0"/></radialGradient></defs><clipPath id="panel"><rect width="130" height="52" rx="18"/></clipPath>
+<g clip-path="url(#panel)"><rect width="130" height="52" fill="#000000"/><path d="" stroke="#9091ca" stroke-width="1.0" stroke-linecap="round" class="twinkle" style="animation-delay:-0.0s"/><path d="" stroke="#f5c3ae" stroke-width="1.38" stroke-linecap="round" class="twinkle" style="animation-delay:-2.4s"/><path d="" stroke="#ffffff" stroke-width="1.76" stroke-linecap="round" class="twinkle" style="animation-delay:-4.8s"/><path d="" stroke="#c6efff" stroke-width="2.14" stroke-linecap="round" class="twinkle" style="animation-delay:-7.199999999999999s"/><ellipse cx="114.4" cy="0" rx="46.8" ry="48.879999999999995" fill="url(#h3)" opacity="0.29"/><ellipse cx="16.900000000000002" cy="52" rx="37.699999999999996" ry="47.84" fill="url(#h1)" opacity="0.21"/><path d="M8 -9l4 8 9 1-7 6 2 9-8 -4-8 4 2-9-7-6 9-1Z" stroke="#ff7847" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="fade" transform="translate(21 23)"/><text x="58" y="33" font-size="20" class="" >Stars</text></g></svg>
