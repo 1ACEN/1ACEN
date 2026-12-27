@@ -3,13 +3,19 @@ from math import sin,cos,pi
 from html import escape
 from xml.etree import ElementTree
 
+import universe as u
 accent, bg = '#ff591f', '#000000'
 def save(name,h,body,w=960):
+    decor=''
+    if name not in ('identity','intro'):
+        decor=u.stars(name,w,h,int(w*h/2100))
+        decor+=u.haze(w*.88,0,w*.36,h*.94,3,.29)+u.haze(w*.13,h,w*.29,h*.92,1,.21)
     data=f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 <style>
-text{{fill:#fff7f3;font-family:Arial,sans-serif}}
-.m{{font-family:monospace;letter-spacing:1px;fill:#ff9369}}
-.s{{fill:#dbc6be}}
+{u.CSS}
+text{{fill:#fffaff;font-family:Arial,sans-serif}}
+.m{{font-family:monospace;letter-spacing:1px;fill:#ffbd8b}}
+.s{{fill:#dcd9ff}}
 .a{{fill:{accent}}}
 .fade{{animation:fade 3s ease-in-out infinite alternate}}
 .flow{{animation:flow 8s linear infinite}}
@@ -19,7 +25,8 @@ text{{fill:#fff7f3;font-family:Arial,sans-serif}}
 @keyframes flow{{to{{stroke-dashoffset:-600}}}}
 @media(prefers-reduced-motion:reduce){{*{{animation:none!important}}.other{{display:none}}.primary{{clip-path:none!important}}}}
 </style>
-<rect width="{w}" height="{h}" rx="18" fill="{bg}"/>{body}</svg>'''
+{u.definitions()}<clipPath id="panel"><rect width="{w}" height="{h}" rx="18"/></clipPath>
+<g clip-path="url(#panel)"><rect width="{w}" height="{h}" fill="{bg}"/>{decor}{body}</g></svg>'''
     ElementTree.fromstring(data)
     Path('assets/'+name+'.svg').write_text(data+'\n')
 
@@ -31,19 +38,8 @@ def dot(x,y,r=4,delay=0):
     return f'<circle cx="{x}" cy="{y}" r="{r}" class="a fade" style="animation-delay:-{delay}s"/>'
 
 def header():
-    s='<defs><clipPath id="edge"><rect width="960" height="246" rx="18"/></clipPath><linearGradient id="fire"><stop stop-color="#ff591f" stop-opacity="0"/><stop offset=".27" stop-color="#ff591f"/><stop offset="1" stop-color="#ff8c53"/></linearGradient></defs><g clip-path="url(#edge)">'
-    for i in range(35):
-        d=f'M505 {235-i*5} C665 {220-i*6} 690 {-135+i*9} 803 {68+i*4} S963 {108-i*8} 1040 {-60+i*9}'
-        s+=line(d,'url(#fire)',1.25,f'opacity="{.19+.48*sin(i*.09):.2f}"')
-        if i%7==0:
-            s+=line(d,'#fff0dc',2.6,f'class="flow" stroke-dasharray="2 598" style="animation-delay:-{i*.38}s"')
-    s+='</g>'+dot(49,48,6)+label(68,54,'1ACEN   /   IIIT NAGPUR',18,'m')
-    s+=label(39,132,'Mudit Chourasiya',55,'','font-weight="bold" letter-spacing="-2"')
-    for i,role in enumerate(['Machine Learning Engineer','Data Engineer','Software Developer']):
-        n=len(role)
-        s+=f'''<style>@keyframes type{i}{{0%{{clip-path:inset(0 100% 0 0);animation-timing-function:steps({n})}}8%,25%{{clip-path:inset(0 0 0 0);animation-timing-function:steps({n})}}32%,100%{{clip-path:inset(0 100% 0 0)}}}}</style>'''
-        s+=label(44,192,role,25,'m '+('primary' if i==0 else 'other'),f'style="transform-box:fill-box;animation:type{i} 18s linear {i*6-2}s infinite both"')
-    save('identity',246,s)
+    save('identity',345,u.hero(label))
+    save('intro',240,u.about(label))
 
 def projects():
     icons = {
@@ -82,17 +78,18 @@ def projects():
     ]
     for i,(slug,name,steps,symbols) in enumerate(cards,1):
         size = 36 if len(name)<10 else (32 if len(name)<=11 else 27)
-        s=label(32,47,f'{i:02d}' if slug!='eclipse' else '09 / FORK',17,'m')
-        s+=label(31,96,name,size,'','font-weight="bold" letter-spacing="-0.7"')
-        s+=line('M235 28V110','#48271b',1)
+        s=u.haze(68,70,116,105,i%4,.55)+u.planet('world',64,69,29,i,i%3==1)
+        s+=label(129,48,'FORK' if slug=='eclipse' else ['INDUSTRIAL AI','DATA ENGINEERING','SEARCH','FINTECH','WILDLIFE','EDUCATION','HEALTH ML','TRANSPORT','FORK'][i-1],13,'m')
+        s+=label(128,92,name,min(size,28) if len(name)<11 else 23,'','font-weight="bold" letter-spacing="-0.7"')
+        s+=line('M317 28V110','url(#edge)',1)
         for j,(step,symbol) in enumerate(zip(steps,symbols)):
-            x=350+j*245
+            x=411+j*217
             if j<2:
-                d=f'M{x+38} 54h169'
-                delay=(i*.43-j*2.45)%6
-                s+=line(d,'#533021')+line(d,'#ff9266',4,f'class="flow" stroke-dasharray="9 591" style="animation-duration:6s;animation-delay:-{delay:.2f}s"')
-            s+=line(icons[symbol],'#ff7944',3,f'transform="translate({x} 54)"')
-            s+=label(x,108,step,24,'','text-anchor="middle"')
+                d=f'M{x+38} 54h141'
+                delay=(i*.43-j*2.17)%6
+                s+=line(d,'url(#prism)',1.4,'opacity=".62"')+line(d,'#fff5de',4,f'class="signal" stroke-dasharray="9 132" style="animation-duration:3.8s;animation-delay:-{delay:.2f}s"')
+            s+=line(icons[symbol],['#ffb578','#fa90bc','#8eeaff'][j],2.6,f'transform="translate({x} 54)"')
+            s+=label(x,108,step,21,'','text-anchor="middle"')
         save(slug,138,s)
 
 def extras():
@@ -100,7 +97,7 @@ def extras():
         save(name,52,line(path,'#ff7847',3,'class="fade" transform="translate(21 23)"')+label(58,33,txt,20),75+len(txt)*11)
     s=label(36,53,'02',31,'m')+label(91,52,'/  Second place',24)+label(924,52,'Genathon 3.0   ·   Tantrafiesta ’25',24,'','text-anchor="end"')
     save('award',78,s+line('M38 69h884',accent,2,'class="flow" stroke-dasharray="80 520"'))
-    s=line('M44 41H370M590 41H916','#69311f')+line('M44 41H370M590 41H916',accent,3,'class="flow" stroke-dasharray="10 590"')
+    s=line('M44 41H370M590 41H916','url(#prism)')+u.flare(372,41,.31)+u.flare(588,41,.31)+line('M44 41H370M590 41H916',accent,3,'class="flow" stroke-dasharray="10 590"')
     save('end',82,s+label(480,49,'< / 1ACEN >',23,'m','text-anchor="middle"'))
     art=['  #    ###   #### ##### #   #',' ##   #   # #     #     ##  #','  #   ##### #     ####  # # #','  #   #   # #     #     #  ##',' ###  #   #  #### ##### #   #']
     save('terminal',158,''.join(label(36,39+i*23,row,21,'m fade',f'xml:space="preserve" style="animation-delay:-{i*.35}s"') for i,row in enumerate(art))+label(512,63,'Mudit Chourasiya',28)+label(513,105,'IIIT Nagpur  /  India',21,'s'))
@@ -119,8 +116,10 @@ def tools():
         s+=label(29,y+6,group,17,'m')
         for j,item in enumerate(items):
             x=142+205*j
+            s+=f'<rect x="{x-12}" y="{y-22}" width="191" height="46" rx="23" fill="#06050d" fill-opacity=".64" stroke="url(#edge)"/>'
             key={'Spark':'apachespark','C++':'cplusplus','scikit-learn':'scikitlearn'}.get(item,item.lower())
-            icon=f'<path fill="#ff8050" d="{icons[key]}"/>' if key in icons else line('M2 5c0-5 20-5 20 0s-20 5-20 0v13c0 5 20 5 20 0V5M2 12c0 5 20 5 20 0','#ff8050')
-            s+=f'<g transform="translate({x} {y-13}) scale(1.1)" class="fade" style="animation-delay:-{.6*j+.4*i}s">{icon}</g>'+label(x+40,y+8,item,22)
+            icon=f'<path fill="#f5b697" d="{icons[key]}"/>' if key in icons else line('M2 5c0-5 20-5 20 0s-20 5-20 0v13c0 5 20 5 20 0V5M2 12c0 5 20 5 20 0','#f5b697')
+            s+=f'<g transform="translate({x} {y-13}) scale(1.1)" class="fade" style="animation-delay:-{.6*j+.4*i}s">{icon}</g>'+label(x+40,y+8,item,19 if len(item)>9 else 22)
     save('stack',196,s)
 if __name__=='__main__': tools()
+

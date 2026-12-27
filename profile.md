@@ -1,8 +1,8 @@
 <img width="100%" src="./assets/identity.svg" alt="Mudit Chourasiya · IIIT Nagpur · Machine learning, data engineering and software development">
 
-I build search engines and data tools. My projects help people investigate sensor alerts, trace cash flow and review wildlife sightings.
+<p align="center"><a href="https://www.linkedin.com/in/mudit-chourasiya-355544325/"><img height="34" src="./assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://github.com/1ACEN?tab=repositories"><img height="34" src="./assets/github.svg" alt="Repositories"></a> <a href="https://github.com/1ACEN?tab=stars"><img height="34" src="./assets/stars.svg" alt="GitHub stars"></a></p>
 
-<a href="https://www.linkedin.com/in/mudit-chourasiya-355544325/"><img height="34" src="./assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://github.com/1ACEN?tab=repositories"><img height="34" src="./assets/github.svg" alt="Repositories"></a> <a href="https://github.com/1ACEN?tab=stars"><img height="34" src="./assets/stars.svg" alt="GitHub stars"></a>
+<img width="100%" src="./assets/intro.svg" alt="I build search engines and data tools. IIIT Nagpur, India · Second place at Genathon 3.0, Tantrafiesta 2025, with Team Data Not Valid">
 
 <details>
 <summary>Terminal identity</summary>
@@ -10,8 +10,6 @@ I build search engines and data tools. My projects help people investigate senso
 <img width="100%" src="./assets/terminal.svg" alt="1ACEN in ASCII lettering · Mudit Chourasiya, IIIT Nagpur, India">
 
 </details>
-
-### Toolkit
 
 <img width="100%" src="./assets/stack.svg" alt="ML — Python, pandas, scikit-learn. Data — SQL, Spark, Databricks, PostgreSQL. Development — C++, JavaScript, Git, Docker.">
 
@@ -58,12 +56,6 @@ I build search engines and data tools. My projects help people investigate senso
 
 </details>
 
-### Achievement
-
-<img width="100%" src="./assets/award.svg" alt="Second place · Genathon 3.0 at Tantrafiesta 2025">
-
-Team **Data Not Valid** · IIIT Nagpur
-
 ### GitHub activity
 
 <img width="100%" src="./assets/year.svg" alt="Isometric public contribution calendar with current and longest streaks over the past year">
@@ -82,8 +74,8 @@ Push times are a sample of public activity. Profile refreshes are excluded.
 <details>
 <summary>GitSkins statistics and languages</summary>
 
-<img width="100%" src="https://www.gitskins.com/api/section/stats?username=1ACEN&amp;theme=satan" alt="GitSkins statistics for 1ACEN">
-<img width="100%" src="https://www.gitskins.com/api/section/stack?username=1ACEN&amp;theme=satan" alt="Language usage across public repositories">
+<img width="100%" src="https://www.gitskins.com/api/section/stats?username=1ACEN&amp;theme=neon" alt="GitSkins statistics for 1ACEN">
+<img width="100%" src="https://www.gitskins.com/api/section/stack?username=1ACEN&amp;theme=neon" alt="Language usage across public repositories">
 
 </details>
 
@@ -103,3 +95,5 @@ One shared board. Anyone with a GitHub account can play the next legal move. The
 </details>
 
 <img width="100%" src="./assets/end.svg" alt="End of 1ACEN profile">
+
+

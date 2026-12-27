@@ -29,8 +29,8 @@ def calendar(weeks):
             x=108+i*15-j*11
             y=240+i*1.9+j*6
             h=3+min(66,13*n**.56)
-            c=['#372420','#9b381b','#d54b1d','#ff672c','#ffab73'][min(n,4)]
-            s+=f'<g class="rise" style="animation-delay:{i*.012:.3f}s" transform="translate({x} {y:.1f})"><path fill="{c}" d="M0 -{h:.1f}l14 2 -10 5 -14 -2Z M-10 {5-h:.1f}l14 2 10 -5V2L4 7 -10 5Z"/><path fill="#000" opacity=".32" d="M-10 {5-h:.1f}l14 2V7L-10 5Z"/></g>'
+            c=['#1b1c34','#423a91','#a44ea1','#ff8b8f','#ffdca5'][min(n,4)]
+            s+=f'<g transform="translate({x} {y:.1f})"><g class="rise" style="animation-delay:{i*.012:.3f}s"><path fill="{c}" d="M0 -{h:.1f}l14 2 -10 5 -14 -2Z M-10 {5-h:.1f}l14 2 10 -5V2L4 7 -10 5Z"/><path fill="#000" opacity=".32" d="M-10 {5-h:.1f}l14 2V7L-10 5Z"/></g></g>'
     save('year',408,s)
 
 def habits(events):
@@ -44,7 +44,7 @@ def habits(events):
         for i,n in enumerate(hours):
             a=pi*i/12
             r=48+38*n/max(hours)
-            s+=line(f'M{195+45*sin(a):.2f} {171-45*cos(a):.2f}L{195+r*sin(a):.2f} {171-r*cos(a):.2f}',accent if n else '#55362a',6)
+            s+=line(f'M{195+45*sin(a):.2f} {171-45*cos(a):.2f}L{195+r*sin(a):.2f} {171-r*cos(a):.2f}','#8cafff' if n else '#353049',6)
         for x,y,t in [(195,74,'00'),(299,177,'06'),(195,280,'12'),(91,177,'18')]:
             s+=label(x,y,t,16,'s','text-anchor="middle"')
         s+=label(195,178,'IST',18,'m','text-anchor="middle"')
@@ -52,7 +52,7 @@ def habits(events):
         for i,n in enumerate(days):
             x=404+i*79
             h=120*n/max(days)
-            s+=f'<rect x="{x}" y="{232-h}" width="36" height="{max(2,h)}" rx="3" fill="{accent}" class="rise"/>'
+            s+=f'<rect x="{x}" y="{232-h}" width="36" height="{max(2,h)}" rx="3" fill="url(#prism)" class="rise"/>'
             s+=label(x+18,261,['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][i],18,'s','text-anchor="middle"')+label(x+18,218-h,n,16,'m','text-anchor="middle"')
     save('habits',302,s)
     rows=[]
@@ -69,3 +69,4 @@ if __name__=='__main__':
     data=fetch('graphql','{user(login:"1ACEN"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}')
     calendar(data['data']['user']['contributionsCollection']['contributionCalendar']['weeks'])
     habits(fetch('users/1ACEN/events/public?per_page=100'))
+
