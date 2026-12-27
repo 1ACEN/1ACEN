@@ -30,12 +30,14 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           from xml.etree import ElementTree as ET
+          from universe import stars, CSS
           path = Path('assets/activity.svg')
           svg = path.read_text()
           x,y,w,h = map(float, ET.fromstring(svg).attrib['viewBox'].split())
           rect = f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" rx="16" fill="#000000"/>'
           start = svg.index('>', svg.index('<svg')) + 1
-          svg = svg[:start] + rect + svg[start:]
+          sky = f'<g transform="translate({x:g} {y:g})" opacity=".24">{stars("snake",int(w),int(h),int(w*h/1250))}</g>'
+          svg = svg[:start] + rect + "<style>" + CSS + "</style>" + sky + svg[start:]
           ET.fromstring(svg)
           path.write_text(svg)
           PY

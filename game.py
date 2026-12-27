@@ -4,6 +4,7 @@ from hashlib import sha256
 from urllib.parse import quote
 import json,os,re
 import chess,chess.svg
+from design import save
 
 def state(board,round_id):
     return sha256(f'{round_id}/{board.fen()}'.encode()).hexdigest()[:12]
@@ -24,7 +25,8 @@ def apply(board,round_id,title):
 def render(board,round_id):
     last=board.peek() if board.move_stack else None
     svg=chess.svg.board(board,lastmove=last,size=480,colors={'square light':'#ded7fd','square dark':'#40366c','square light lastmove':'#ffe1b6','square dark lastmove':'#ad659a','margin':'#000000','coord':'#fff4ed'})
-    Path('assets/chess.svg').write_text(svg)
+    svg=svg.replace('<svg ', '<svg x="240" y="16" ', 1)
+    save('chess',512,svg)
     def link(move,txt):
         title=quote('Chess '+state(board,round_id)+' '+move)
         return f'[{txt}](https://github.com/1ACEN/1ACEN/issues/new?title={title}&body=Play%20this%20move.)'

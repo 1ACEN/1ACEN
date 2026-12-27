@@ -1,6 +1,7 @@
 from pathlib import Path
 from math import sin,cos,pi
 from html import escape
+from textwrap import wrap
 from xml.etree import ElementTree
 
 import universe as u
@@ -8,8 +9,8 @@ accent, bg = '#ff591f', '#000000'
 def save(name,h,body,w=960):
     decor=''
     if name not in ('identity','intro'):
-        decor=u.stars(name,w,h,int(w*h/2100))
-        decor+=u.haze(w*.88,0,w*.36,h*.94,3,.29)+u.haze(w*.13,h,w*.29,h*.92,1,.21)
+        decor=u.stars(name,w,h,int(w*h/1150))
+        decor+=u.haze(w*.88,0,w*.36,h*.94,3,.19)+u.haze(w*.13,h,w*.29,h*.92,1,.14)
     data=f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 <style>
 {u.CSS}
@@ -90,11 +91,29 @@ def projects():
                 s+=line(d,'url(#prism)',1.4,'opacity=".62"')+line(d,'#fff5de',4,f'class="signal" stroke-dasharray="9 132" style="animation-duration:3.8s;animation-delay:-{delay:.2f}s"')
             s+=line(icons[symbol],['#ffb578','#fa90bc','#8eeaff'][j],2.6,f'transform="translate({x} 54)"')
             s+=label(x,108,step,21,'','text-anchor="middle"')
-        save(slug,138,s)
+        descriptions = {
+            "lineguard": "Forecasts steam temperature one minute ahead and shows which sensors contributed to each alert.",
+            "strata": "Checks boiler telemetry in Databricks. Structural errors block a report, and missing readings stay visible to analysts.",
+            "sift": "Searches over 10,000 documentation entries and uses a SIEVE cache for repeat queries.",
+            "ledgerflow": "Lets finance teams compare forecast and actual cash flow, then drill into individual transactions. Demo uses synthetic data.",
+            "pench": "Helps reviewers sort camera-trap images and map wildlife sightings. The demo simulates tiger identification.",
+            "shiksha": "Turns a recorded lesson into coaching feedback using speech, gestures and the transcript.",
+            "genathon": "Flask prototype that converts selected symptoms into model inputs and displays a predicted disease label.",
+            "seats": "Java train booking app with seat selection, ticketing and optional MySQL authentication.",
+            "eclipse": "Fork of Vikas345saini’s project with separate patient and doctor dashboards."
+        }
+        s+=line('M32 130H928','url(#edge)',1,'opacity=".8"')
+        for j,txt in enumerate(wrap(descriptions[slug],width=78)):
+            s+=label(32,157+j*25,txt,21,'s')
+        save(slug,204,s)
 
 def extras():
     for name,txt,path in [('linkedin','LinkedIn','M0 0v13M0 -6v.1M7 0v13M7 6q10 -13 10 0v7'),('github','Repositories','M-3 -7h8l4 4h12v17H-3Z'),('stars','Stars','M8 -9l4 8 9 1-7 6 2 9-8 -4-8 4 2-9-7-6 9-1Z')]:
-        save(name,52,line(path,'#ff7847',3,'class="fade" transform="translate(21 23)"')+label(58,33,txt,20),75+len(txt)*11)
+        save(name,52,line(path,'#ffb578',2.6,'class="fade" transform="translate(70 23)"')+label(102,33,txt,21),310)
+    for name,title in [('workheading','Selected work'),('activityheading','GitHub activity'),('playheading','Playground')]:
+        s=u.flare(36,32,.22)+label(63,40,title,30,'','font-weight="600"')
+        s+=line('M910 32H720','url(#prism)',1.5,'opacity=".75"')
+        save(name,66,s)
     s=label(36,53,'02',31,'m')+label(91,52,'/  Second place',24)+label(924,52,'Genathon 3.0   ·   Tantrafiesta ’25',24,'','text-anchor="end"')
     save('award',78,s+line('M38 69h884',accent,2,'class="flow" stroke-dasharray="80 520"'))
     s=line('M44 41H370M590 41H916','url(#prism)')+u.flare(372,41,.31)+u.flare(588,41,.31)+line('M44 41H370M590 41H916',accent,3,'class="flow" stroke-dasharray="10 590"')

@@ -1,6 +1,6 @@
-<img width="100%" src="./assets/identity.svg" alt="Mudit Chourasiya · IIIT Nagpur · Machine learning, data engineering and software development">
+<img width="100%" src="./assets/identity.svg" alt="Mudit Chourasiya · IIIT Nagpur">
 
-<p align="center"><a href="https://www.linkedin.com/in/mudit-chourasiya-355544325/"><img height="34" src="./assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://github.com/1ACEN?tab=repositories"><img height="34" src="./assets/github.svg" alt="Repositories"></a> <a href="https://github.com/1ACEN?tab=stars"><img height="34" src="./assets/stars.svg" alt="GitHub stars"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/mudit-chourasiya-355544325/"><img width="32%" src="./assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://github.com/1ACEN?tab=repositories"><img width="32%" src="./assets/github.svg" alt="Repositories"></a> <a href="https://github.com/1ACEN?tab=stars"><img width="32%" src="./assets/stars.svg" alt="GitHub stars"></a></p>
 
 <img width="100%" src="./assets/intro.svg" alt="I build search engines and data tools. IIIT Nagpur, India · Second place at Genathon 3.0, Tantrafiesta 2025, with Team Data Not Valid">
 
@@ -13,50 +13,38 @@
 
 <img width="100%" src="./assets/stack.svg" alt="ML — Python, pandas, scikit-learn. Data — SQL, Spark, Databricks, PostgreSQL. Development — C++, JavaScript, Git, Docker.">
 
-### Selected work
+<a name="selected-work"></a>
 
-<a href="https://github.com/1ACEN/LineGuard"><img width="100%" src="./assets/lineguard.svg" alt="LineGuard · Sensors to forecast to alert"></a>
+<img width="100%" src="./assets/workheading.svg" alt="Selected work">
 
-**[LineGuard ↗](https://github.com/1ACEN/LineGuard)** forecasts steam temperature one minute ahead and shows which sensors contributed to each alert.
+<a href="https://github.com/1ACEN/LineGuard"><img width="100%" src="./assets/lineguard.svg" alt="LineGuard · Sensors to forecast to alert. Forecasts steam temperature one minute ahead and shows which sensors contributed to each alert."></a>
 
-<img width="100%" src="./assets/strata.svg" alt="Strata · Ingest, validate and report">
+<img width="100%" src="./assets/strata.svg" alt="Strata · Ingest, validate and report. Checks boiler telemetry in Databricks. Structural errors block a report, and missing readings stay visible to analysts.">
 
-**Strata** checks boiler telemetry in Databricks. Structural errors block a report, and missing readings stay visible to analysts.
+<a href="https://sift-hbb5.onrender.com/"><img width="100%" src="./assets/sift.svg" alt="Sift · Query, index lookup and ranking. Searches over 10,000 documentation entries and uses a SIEVE cache for repeat queries."></a>
 
-<a href="https://sift-hbb5.onrender.com/"><img width="100%" src="./assets/sift.svg" alt="Sift · Query, index lookup and ranking"></a>
+<a href="https://github.com/1ACEN/LedgerFlow"><img width="100%" src="./assets/ledgerflow.svg" alt="LedgerFlow · Payments → Cash flow → Forecast. Lets finance teams compare forecast and actual cash flow, then drill into individual transactions. Demo uses synthetic data."></a>
 
-**[Sift ↗](https://sift-hbb5.onrender.com/)** searches over 10,000 documentation entries and uses a SIEVE cache for repeat queries.
-
-<a href="https://github.com/1ACEN/LedgerFlow"><img width="100%" src="./assets/ledgerflow.svg" alt="LedgerFlow · Payments → Cash flow → Forecast"></a>
-
-**[LedgerFlow ↗](https://github.com/1ACEN/LedgerFlow)** lets finance teams compare forecast and actual cash flow, then drill into individual transactions. The demo starts with synthetic data.
-
-<a href="https://github.com/1ACEN/Pench_Eye"><img width="100%" src="./assets/pench.svg" alt="Pench Eye · Camera trap → Review → Map"></a>
-
-**[Pench Eye ↗](https://github.com/1ACEN/Pench_Eye)** helps reviewers sort camera-trap images and map wildlife sightings. The demo simulates tiger identification.
+<a href="https://github.com/1ACEN/Pench_Eye"><img width="100%" src="./assets/pench.svg" alt="Pench Eye · Camera trap → Review → Map. Helps reviewers sort camera-trap images and map wildlife sightings. The demo simulates tiger identification."></a>
 
 <details>
 <summary>More projects · Education, health and transport</summary>
 
-<a href="https://github.com/1ACEN/shikshaNetra-ml"><img width="100%" src="./assets/shiksha.svg" alt="Shiksha Netra · Lesson → Analysis → Feedback"></a>
+<a href="https://github.com/1ACEN/shikshaNetra-ml"><img width="100%" src="./assets/shiksha.svg" alt="Shiksha Netra · Lesson → Analysis → Feedback. Turns a recorded lesson into coaching feedback using speech, gestures and the transcript."></a>
 
-**[Shiksha Netra ↗](https://github.com/1ACEN/shikshaNetra-ml)** turns a recorded lesson into coaching feedback using speech, gestures and the transcript.
+<a href="https://github.com/1ACEN/Genathon-disease-prediction"><img width="100%" src="./assets/genathon.svg" alt="Genathon · Symptoms → Model → Prediction. Flask prototype that converts selected symptoms into model inputs and displays a predicted disease label."></a>
 
-<a href="https://github.com/1ACEN/Genathon-disease-prediction"><img width="100%" src="./assets/genathon.svg" alt="Genathon · Symptoms → Model → Prediction"></a>
+<a href="https://github.com/1ACEN/Seat-Management"><img width="100%" src="./assets/seats.svg" alt="Seat Manager · Train → Seat → Ticket. Java train booking app with seat selection, ticketing and optional MySQL authentication."></a>
 
-**[Genathon ↗](https://github.com/1ACEN/Genathon-disease-prediction)** is a Flask prototype that converts selected symptoms into model inputs and displays a predicted disease label.
+<a href="https://github.com/1ACEN/Do-not-exist"><img width="100%" src="./assets/eclipse.svg" alt="Eclipse · Patient → Records → Dashboard. Fork of Vikas345saini’s project with separate patient and doctor dashboards."></a>
 
-<a href="https://github.com/1ACEN/Seat-Management"><img width="100%" src="./assets/seats.svg" alt="Seat Manager · Train → Seat → Ticket"></a>
-
-**[Seat Management ↗](https://github.com/1ACEN/Seat-Management)** is a Java train booking app with seat selection, ticketing and optional MySQL authentication.
-
-<a href="https://github.com/1ACEN/Do-not-exist"><img width="100%" src="./assets/eclipse.svg" alt="Eclipse · Patient → Records → Dashboard"></a>
-
-**[Healthcare Eclipse ↗](https://github.com/1ACEN/Do-not-exist)** is a fork of [Vikas345saini’s project](https://github.com/Vikas345saini/Do-not-exist) with separate patient and doctor dashboards.
+Source fork: [Vikas345saini/Do-not-exist](https://github.com/Vikas345saini/Do-not-exist).
 
 </details>
 
-### GitHub activity
+<a name="github-activity"></a>
+
+<img width="100%" src="./assets/activityheading.svg" alt="GitHub activity">
 
 <img width="100%" src="./assets/year.svg" alt="Isometric public contribution calendar with current and longest streaks over the past year">
 
@@ -79,7 +67,9 @@ Push times are a sample of public activity. Profile refreshes are excluded.
 
 </details>
 
-### Playground
+<a name="playground"></a>
+
+<img width="100%" src="./assets/playheading.svg" alt="Playground">
 
 <img width="100%" src="./assets/activity.svg" alt="Snake tracing my GitHub contributions, refreshed daily">
 
@@ -88,7 +78,7 @@ Push times are a sample of public activity. Profile refreshes are excluded.
 
 One shared board. Anyone with a GitHub account can play the next legal move. The first valid move for a position wins the turn.
 
-<img width="400" src="./assets/chess.svg" alt="Community chess board">
+<img width="100%" src="./assets/chess.svg" alt="Community chess board">
 
 {{moves}}
 

@@ -11,14 +11,13 @@ CSS = """
 .trace{animation:trace 13s linear infinite}
 .signal{animation:signal 3.8s linear infinite}
 @keyframes signal{to{stroke-dashoffset:-141}}
-.secondary{opacity:0}
 @keyframes twinkle{from{opacity:.27}to{opacity:1}}
 @keyframes drift{from{transform:translate(-14px,-6px)}to{transform:translate(15px,8px)}}
 @keyframes breathe{from{opacity:.62}to{opacity:1}}
 @keyframes float{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
 @keyframes orbit{to{transform:rotate(360deg)}}
 @keyframes trace{to{stroke-dashoffset:-1200}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.secondary{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 """
 
 def gradient(name,colors,params=''):
@@ -71,11 +70,8 @@ def hero(label):
     s+='<g transform="translate(960 345) rotate(180) scale(1 .63)" opacity=".88">'+curtain()+'</g>'
     s+=haze(477,168,367,111,3,.14)
     middle='text-anchor="middle"'
-    s+=label(480,117,'1 A C E N    /    I N D I A',15,'m',middle)
-    s+=label(480,192,'Mudit Chourasiya',70,'',middle+' font-weight="700" letter-spacing="-3"')
-    for i,t in enumerate(['Machine Learning Engineer','Data Engineer','Software Developer']):
-        s+=f'<style>@keyframes role{i}{{0%,33%,100%{{opacity:0;transform:translateY(5px)}}4%,28%{{opacity:1;transform:translateY(0)}}32%{{opacity:0;transform:translateY(-5px)}}}}</style>'
-        s+=label(480,240,t,24,'s '+('secondary' if i else 'primary'),middle+f' opacity="{0 if i else 1}" style="animation:role{i} 18s ease-in-out {i*6-2}s infinite both"')
+    s+=label(480,134,'1 A C E N    /    I N D I A',15,'m',middle)
+    s+=label(480,202,'Mudit Chourasiya',70,'',middle+' font-weight="700" letter-spacing="-3"')
     return s+flare(81,237,.28)+flare(882,175,.25)
 
 def planet(key,x,y,r,index,rings=False):
@@ -102,8 +98,7 @@ def about(label):
     s='<rect width="616" height="240" rx="18" fill="#000000"/><rect x="630" width="330" height="113" rx="18"/><rect x="630" y="127" width="330" height="113" rx="18"/>'
     s+=haze(475,106,179,158,1,.4)+haze(362,185,187,124,0,.3)+haze(869,39,160,88,3,.42)+haze(919,205,134,99,0,.52)
     s+=stars('about',960,240,178)+planet('saturn',471,121,68,0,True)
-    s+=label(32,51,'ABOUT ME',16,'m')+label(31,103,'I build search engines',28,'','font-weight="bold"')+label(31,139,'and data tools.',28,'','font-weight="bold"')
-    s+=label(32,194,'ML  /  Data  /  Software',19,'s')
+    s+=label(32,51,'ABOUT ME',16,'m')+label(31,115,'I build search engines',28,'','font-weight="bold"')+label(31,151,'and data tools.',28,'','font-weight="bold"')
     s+=label(655,39,'STUDYING AT',15,'m')+label(655,79,'IIIT Nagpur',25)+planet('earth',899,55,30,4)
     s+=label(655,155,'GENATHON 3.0  /  2025',14,'m')+label(655,190,'Second place',24)+label(655,218,'Team Data Not Valid',16,'s')+flare(898,185,.72)
     return s+''.join(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="none" stroke="url(#edge)" stroke-width="2"/>' for x,y,w,h in [(1,1,614,238),(631,1,328,111),(631,128,328,111)])+'<path d="M623 0V240M630 120H960" stroke="#000" stroke-width="12"/>'

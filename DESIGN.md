@@ -6,7 +6,7 @@
 |---|---|---|
 |Universe (live)|neon|#000000|
 
-The live profile uses a spectrum of gold, pink, violet and blue against black. Every custom panel includes a deterministic star field, with lightweight CSS animations and reduced-motion support. The gallery in [themes/](themes/) contains alternate palette previews.
+The live profile uses a spectrum of gold, pink, violet and blue against black. Role titles have been removed. Project summaries, social buttons, and section titles are rendered inside starry panels. The GitHub website frame and disclosure controls follow the visitor’s GitHub appearance settings. Every custom panel includes a deterministic star field, with lightweight CSS animations and reduced-motion support. The gallery in [themes/](themes/) contains alternate palette previews.
 
 ## V1 theme previews
 
